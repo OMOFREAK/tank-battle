@@ -1,4 +1,4 @@
-# 坦克大战
+# 坦克大战 Made By Claude Code
 
 经典的 HTML5 坦克大战游戏
 
